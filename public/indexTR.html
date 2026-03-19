@@ -1,0 +1,990 @@
+﻿<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>İTÜ AUV Takımı</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/custom/customstuff.css">
+    <link rel="stylesheet" href="css/custom/timeline.css">
+    <link rel="icon" type="image/x-icon" href="images/icon/favicon.ico">
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Saira:wght@500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- Icon Font Stylesheet -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+        integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.3/font/bootstrap-icons.css">
+    <!-- Libraries Stylesheet -->
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="lib/swiper/swiper-bundle.min.css">
+</head>
+
+<body>
+    <!-- Spinner Start -->
+    <div id="spinner"
+        class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+        <div class="spinner-grow text-primary" role="status"></div>
+    </div>
+    <!-- Spinner End -->
+
+
+    <!-- Navbar Start -->
+    <div class="container-fluid fixed-top px-0 wow fadeIn" data-wow-delay="0.1s">
+        <div class="top-bar text-white-50 row gx-0 align-items-center d-none d-lg-flex">
+            <div class="col-lg-6 px-5 text-start">
+                <small><i class="bi bi-geo-alt-fill"></i> İTU Maslak Kampüsü, İstanbul,
+                    Türkiye</small>
+                <small class="ms-4"><i class="bi bi-envelope-fill"></i> auv@itu.edu.tr</small>
+            </div>
+            <div class="col-lg-6 px-5 text-end">
+                <small>Bizi takip et:</small>
+                <a class="text-white-50 ms-3" href="https://www.linkedin.com/company/itu-auv-team" target="_blank"><i
+                        class="bi bi-linkedin"></i></a>
+                <a class="text-white-50 ms-3" href="https://www.instagram.com/ituauvteam/" target="_blank"><i
+                        class="bi bi-instagram"></i></a>
+                <a class="text-white-50 ms-3" href="https://twitter.com/ituauvteam" target="_blank"><i
+                        class="bi bi-twitter"></i></a>
+            </div>
+        </div>
+
+        <nav class="navbar navbar-dark navbar-expand-lg  py-lg-0 px-lg-5 wow fadeIn" data-wow-delay="0.1s">
+            <a href="indexTR.html" class="navbar-brand ms-4 ms-lg-0">
+                <img src="images/logo/auvLogo.png" width="100px" alt="">
+            </a>
+            <p class="header-text">İTÜ AUV Takımı</p>
+
+            <button type="button" class="navbar-toggler me-4" data-bs-toggle="collapse"
+                data-bs-target="#navbarCollapse">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarCollapse">
+
+                <ul class="navbar-nav ms-auto p-4 p-lg-0">
+                    <li class="nav-item">
+                        <a href="indexTR.html" class="nav-link active">Ana Sayfa</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="takım.html" class="nav-link dropdown-toggle" id="teamLink">Takımımız</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="takım-elektronik.html">Elektronik</a></li>
+                            <li><a class="dropdown-item" href="takım-yazılım.html">Yazılım</a></li>
+                            <li><a class="dropdown-item" href="takım-mekanik.html">Mekanik</a></li>
+                            <li><a class="dropdown-item" href="takım-organizasyon.html">İş Geliştirme ve Operasyon</a>
+                            </li>
+
+                            <li><a class="dropdown-item" href="takım-mentorlar.html">Mentörler</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a href="arac-taluy.html" class="nav-link dropdown-toggle" id="vehicleLink">Araçlar</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="arac-taluy-mini.html">Taluy Mini</a></li>
+                            <li><a class="dropdown-item" href="arac-taluy.html">Taluy</a></li>
+                            <li><a class="dropdown-item" href="arac.html">Turkuaz</a></li>
+
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a href="gallery.html" class="nav-link">Galeri</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="blog.html" class="nav-link">Blog</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="sponsorluk.html" class="nav-link highlight">Sponsorluk</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="iletisim.php" class="nav-link">İletişim</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="https://form.jotform.com/212834391405049" target="_blank" class="nav-link">Başvur</a>
+                    </li>
+
+
+                </ul>
+
+
+                <div class="d-none d-lg-flex ms-2">
+                    <a class="" href="index.html">
+
+                        <div class="d-inline-block rounded-pill bg-secondary text-white py-1 px-3 ">English<i
+                                class="bi bi-translate" style="margin-left: 10px;"></i>
+                        </div>
+
+                    </a>
+                </div>
+            </div>
+        </nav>
+    </div>
+    <!-- Navbar End -->
+
+
+    <!-- Carousel Start -->
+    <div class="container-fluid p-0 mb-5">
+        <div id="header-carousel" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img class="w-100" src="images/placeResized.jpg" alt="Image">
+                    <div class="carousel-caption">
+                        <div class="container">
+                            <div class="row justify-content-center">
+                                <div class="col-lg-7 pt-5">
+                                    <h1 class="display-4 text-white mb-3 animated slideInDown">geleceğe dalış yap.
+                                    </h1>
+                                    <!-- <a class="btn btn-secondary py-2 px-3 animated slideInDown"
+                                            href="https://form.jotform.com/212834391405049" target="_blank">
+                                            Katılım Başvurusu
+                                        </a> -->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- <div class="carousel-item">
+                        <img class="w-100" src="images/" alt="Image">
+                        <div class="carousel-caption">
+                            <div class="container">
+                                <div class="row justify-content-center">
+                                    <div class="col-lg-7 pt-5">
+                                        <h1 class="display-4 text-white mb-3 animated slideInDown">Geleceğe Dalış Yap
+                                        </h1>
+                                        <a class="btn btn-secondary py-2 px-3 animated slideInDown"
+                                            href="https://form.jotform.com/212834391405049" target="_blank">
+                                            Katılım Başvurusu
+
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div> -->
+            </div>
+            <!-- <button class="carousel-control-prev" type="button" data-bs-target="#header-carousel"
+                    data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#header-carousel"
+                    data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button> -->
+        </div>
+    </div>
+    <!-- Carousel End -->
+
+    <div class="container-fluid" style="background-color: #1c1c1c;">
+        <!-- About Start -->
+        <div class="container-fluid mt-5 text-white">
+            <div class="container">
+                <div class="row g-5">
+                    <div class="col-lg-6 wow fadeInLeft" data-wow-delay="0.6s">
+                        <div class="position-relative overflow-hidden h-100" style="min-height: 400px;">
+                            <img class="position-absolute w-100 h-100 pt-5 pe-5" src="images/working-place.jpg" alt=""
+                                style="object-fit: cover;">
+                            <img class="position-absolute top-0 end-0 bg-dark ps-2 pb-2"
+                                src="images/vehicle-pool-gs.jpg" alt="" style="width: 200px; height: 200px;">
+                        </div>
+                    </div>
+                    <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.5s">
+                        <div class="h-100">
+
+                            <h1 class=" display-6 mb-5 fw-bold ">Hakkımızda</h1>
+
+                            <p class=" mb-5 ">2016 yılında İTÜ Gemi İnşaatı ve Deniz Bilimleri Fakültesi bünyesinde
+                                uzaktan kumandalı su altı araçları (ROV) yaparak çalışmalarına başlayan ekibimiz 2
+                                yıllık su altı robotiği tecrübelerini otonom teknolojilerle buluşturmak amacıyla
+                                2018 yılında İTÜ AUV Takımı olarak kurulmuştur.
+                            </p>
+                            <p class="mb-5 ">
+                                Türkiye’de ve yurt dışında katıldığı yarışmalarda büyük başarılara imza atan İTÜ AUV
+                                Takımı, asıl hedefini Singapur, İtalya ve Amerika Birleşik Devletleri'nde
+                                gerçekleşecek olan çeşitli AUV yarışmalarında ülkemizi ve üniversitemizi en iyi
+                                şekilde temsil etmek olarak belirlemiştir.
+                            </p>
+                            <a class="btn btn-outline-secondary py-2 px-3" href="iletisim.php">
+                                İletişim
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- About End -->
+
+        <!--Video start-->
+
+        <div class="container-fluid  py-5 text-white">
+            <!-- New Competition 1 - Image Left, Text Right -->
+            <div class="container my-5 py-3">
+                <div class="row justify-content-between align-items-center">
+                    <div class="col-lg-6 wow fadeInLeft" data-wow-delay="0.7s">
+                        <div class="">
+                            <img src="images/RoboSub_2026.jpg" alt="Image" style="width:100%;">
+                        </div>
+                    </div>
+                    <div class="col-lg-5 wow fadeInRight" data-wow-delay="0.9s">
+                        <h2 class="section-title text-left mb-4 fw-bold">Robosub 2026</h2>
+                        <p class="">İlki 1997 yılında ABD California Eyaleti San Diego şehrinde Amerikan Deniz
+                            Kuvvetleri’ne
+                            ait TRANSDEC’te gerçekleştirilen yarışma, dünyanın en prestijli otonom su altı yarışmasıdır.
+                            AUVSI derneği ve Robonation tarafından gerçekleştirilmektedir.
+                        </p>
+                        <p class="">İTÜ AUV Takımı olarak, önceki başarılarımızdan aldığımız güçle
+                            <b>RoboSub 2026</b> yarışmasına hazırlıklarımızı sürdürüyoruz.
+                            Hedefimiz, mühendislik kabiliyetlerimizi daha ileri taşımak ve ülkemizi en iyi şekilde
+                            temsil etmektir.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="container my-5 py-3">
+                <div class="row justify-content-between align-items-center">
+                    <div class="col-lg-5 wow fadeInLeft" data-wow-delay="0.7s">
+                        <h2 class="section-title text-left mb-4 fw-bold">TAC Challenge 2026</h2>
+                        <p class="">TAC Challenge, Tau Autonomy Center tarafından Norveç’te düzenlenen otonom su altı
+                            araçlarının
+                            ileri seviye algılama, karar verme ve görev planlama yeteneklerini ölçmeyi amaçlayan
+                            prestijli bir AUV yarışmasıdır.
+                        </p>
+                        <p class="">İTÜ AUV Takımı olarak, 2026 yılında <b>TAC Challenge’a</b> katılmayı hedefliyoruz.
+                            Uluslararası yarışma tecrübesi ve mühendislik birikimini bu platforma taşıyarak; kendimizi
+                            bir adım daha ileriye taşımayı amaçlıyoruz.
+                        </p>
+                    </div>
+                    <div class="col-lg-6 wow fadeInRight" data-wow-delay="0.9s">
+                        <div class="">
+                            <img src="images/Tac Challange 2026.png" alt="Image" style="width:100%;">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="container my-5 py-3">
+                <div class="row justify-content-between align-items-center">
+                    <div class="col-lg-6 wow fadeInLeft" data-wow-delay="0.7s">
+                        <div class="">
+                            <img src="images/Teknofest_2026.png" alt="Image" style="width:100%;">
+                        </div>
+                    </div>
+                    <div class="col-lg-5 wow fadeInRight" data-wow-delay="0.9s">
+                        <h2 class="section-title text-left mb-4 fw-bold">Teknofest 2026</h2>
+                        <p class="">İTÜ AUV Takımı olarak, <b>Teknofest 2026 İnsansız Su Altı Sistemleri İleri
+                                Kategorisi’nde</b> yarışmaya katılmak için yoğun bir şekilde çalışıyoruz.
+                        </p>
+                        <p class="">Hedefimiz, edindiğimiz tecrübe ve mühendislik birikimiyle <b>TEKNOFEST 2026’da</b>
+                            daha güçlü bir şekilde yer almak ve yeniden derece elde etmektir.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="container my-5 py-3">
+                <div class="row justify-content-between align-items-center">
+                    <div class="col-lg-5 wow fadeInLeft" data-wow-delay="0.7s">
+                        <h2 class="section-title text-left mb-4 fw-bold">RoboSub 2025</h2>
+                        <p class="">İTÜ AUV Takımı olarak, önceki başarılarımızdan aldığımız güçle <b>9 farklı ülkeden
+                                58 takımın</b> katıldığı RoboSub 2025 yarışmada <b>Dünya 3.’lüğü</b> elde ederek önemli
+                            bir uluslararası başarıya imza attık.
+                        </p>
+                        <p class="">RoboSub görevleri kapsamında araçlardan; <b>kapıdan geçiş, görüntü işleme tabanlı
+                                hedef ve nesne algılama, akustik haberleşme, rastgele pinger tespiti ve yönelim, torpido
+                                fırlatma, manipülasyon ve görevler arası otonom geçiş</b> gibi karmaşık görevleri
+                            başarıyla gerçekleştirmeleri beklenmektedir.
+                        </p>
+                    </div>
+                    <div class="col-lg-6 wow fadeInRight" data-wow-delay="0.9s">
+                        <div id="robosub2025Carousel" class="carousel slide" data-bs-ride="false">
+                            <div class="carousel-inner" style="height: 350px;">
+                                <div class="carousel-item active h-100">
+                                    <img src="images/RoboSub 2025.jpg" class="w-100 h-100 border border-secondary"
+                                        style="object-fit: cover;" alt="RoboSub 2025">
+                                </div>
+                                <div class="carousel-item h-100">
+                                    <video class="w-100 h-100 border border-secondary" style="object-fit: cover;"
+                                        controls>
+                                        <source src="files/RoboSub2025.mp4" type="video/mp4">
+                                        Your browser does not support HTML video.
+                                    </video>
+                                </div>
+                            </div>
+                            <button class="carousel-control-prev" type="button" data-bs-target="#robosub2025Carousel"
+                                data-bs-slide="prev" style="width: 10%; height: 60%; top: 15%;">
+                                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                <span class="visually-hidden">Previous</span>
+                            </button>
+                            <button class="carousel-control-next" type="button" data-bs-target="#robosub2025Carousel"
+                                data-bs-slide="next" style="width: 10%; height: 60%; top: 15%;">
+                                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                <span class="visually-hidden">Next</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="container my-5 py-3">
+                <div class="row justify-content-between align-items-center">
+                    <div class="col-lg-6 wow fadeInLeft" data-wow-delay="0.9s">
+                        <div class="">
+                            <img src="images/Teknofest 2025.jpg" alt="Image" style="width:100%;">
+
+                        </div>
+                    </div>
+                    <div class="col-lg-5 wow fadeInRight" data-wow-delay="0.7s">
+                        <h2 class="section-title text-left mb-4 fw-bold">Teknofest 2025</h2>
+                        <p class="">İTÜ AUV Takımı olarak, <b>TEKNOFEST 2025 İnsansız Su Altı Araçları Yarışması’nın
+                                İleri Kategorisi</b> kapsamında katıldığımız yarışmada <b>3.’lük derecesi</b> elde
+                            ederken, geliştirdiğimiz otonom sistemlerin yazılım mimarisi ve algoritmik yaklaşımı
+                            sayesinde <b>“En Özgün Yazılım”</b> mansiyon ödülüne layık görüldük.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="container my-5 py-3">
+                <div class="row justify-content-between align-items-center">
+                    <div class="col-lg-5 wow fadeInLeft" data-wow-delay="0.7s">
+                        <h2 class="section-title text-left mb-4 fw-bold">RoboSub 2024</h2>
+                        <p class="">2024 senesinde AUVSI Derneği ve RoboNation tarafından 27. si düzenlenen RoboSub
+                            2024 yarışmasında İTÜ AUV Takımı olarak <span class="fw-bold">Taluy</span> isimli
+                            aracımız ve ekibimizle büyük bir başarıya imza attık. Teknik Sunum kategorisinde
+                            <span class="fw-bold">birincilik</span>, Teknik Dokümantasyon kategorisinde
+                            <span class="fw-bold">üçüncülük</span> ve iki görevi eş zamanlı gerçekleştirebilen
+                            <span class="fw-bold">tek takım</span> olarak <span class="fw-bold">En İyi Görev
+                                Yapan Araç</span> ödülüne layık görüldük. Bu başarılarımız, takımımızın mühendislik
+                            </span>yetkinliğini ve otonom sistemlerdeki inovatif yaklaşımını bir kez daha ortaya koydu.
+                        </p>
+                    </div>
+                    <div class="col-lg-6 wow fadeInRight" data-wow-delay="0.9s">
+                        <div class="">
+                            <img src="images/2024_robosub.jpeg" alt="Image" style="width:100%;">
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="container my-5 py-3">
+                <div class="row justify-content-between align-items-center">
+                    <div class="col-lg-6 wow fadeInLeft" data-wow-delay="0.7s">
+                        <div class="">
+                            <img src="images/2023_italya_rami.jpg" alt="Image" style="width:100%;">
+
+                        </div>
+                    </div>
+                    <div class="col-lg-5 wow fadeInRight" data-wow-delay="0.7s">
+                        <h2 class="section-title text-left mb-4 fw-bold">RAMI Competition</h2>
+                        <p class="">İtalya’nın La Spezia kentinde 2022 senesinde ilki gerçekleştirilen RAMI Competition,
+                            operatörler tarafından gerçekleştirilmesi zor olan görevleri barındıran, tamamı otonom
+                            görevlerden oluşan bir yarışmadır. Yarışma, La Spezia kentinde açık deniz ortamında
+                            gerçekleştirilmektedir. Değişken derinlik, akıntı, bulanık su gibi birçok zorlu görevleri
+                            bulunan bu yarışmada, sızıntısı olan bir borunun gözlemlenmesi ve sonrasında su altı
+                            araçları tarafından tamamen otonom bir şekilde tamir edilmesi beklenmektedir.
+                        </p>
+                        <p class="">Çoğunlukla Avrupa ülkelerinin Lisansüstü derecesindeki takımlarına ev sahipliği
+                            yapan bu yarışmaya İTÜ AUV Takımı olarak 2023 yılında katılım gösterip 2. olarak yarışmayı
+                            tamamlamış ve En İyi Teknik Sunum Ödülü’ne layık görülmüştür.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="container my-5 py-3">
+                <div class="row justify-content-between align-items-center">
+                    <div class="col-lg-5 wow fadeInLeft" data-wow-delay="0.7s">
+                        <h2 class="section-title text-left  mb-4 fw-bold">Singapore AUV Challenge</h2>
+                        <p class="">2013 yılında ilki kez düzenlenen Singapore AUV Challenge (SAUVC), farklı
+                            disiplinlerin bir araya gelerek zorlu su altı şartlarında otonom görevler
+                            gerçekleştirebilen robotlar üretmesini hedefleyen bir yarışmadır. </p>
+                        <p class="">İTÜ AUV Takımı Türkiye’den katılım sağlayan tek takım olarak 2022 yılında 19
+                            ülkeden 42 farklı AUV takımı ile mücadele etmiş ve <span class="fw-bold">Dünya
+                                Şampiyonluğu</span> elde etmiştir..</p>
+                    </div>
+                    <div class="col-lg-6  wow fadeInRight data-wow-delay=" 0.9s">
+
+                        <video class="w-100 border border-secondary" controls>
+                            <source src="files/İTÜ_AUV_TAKIMI_YARIŞMA_HAZIRLIK.mp4" type="video/mp4">
+
+                            Your browser does not support HTML video.
+                        </video>
+                    </div>
+
+                </div>
+            </div>
+            <div class="container my-5 py-3">
+                <div class="row justify-content-between align-items-center">
+                    <div class="col-lg-6 wow fadeInLeft" data-wow-delay="0.9s">
+                        <div class="">
+                            <img src="images/DSC_8016.jpg" alt="Image" style="width:100%;">
+
+                        </div>
+                    </div>
+                    <div class="col-lg-5 wow fadeInRight" data-wow-delay="0.7s">
+                        <h2 class="section-title text-left mb-4 fw-bold">RoboSub 2021</h2>
+                        <p class="">İlki 1997 yılında ABD California Eyaleti San Diego şehrinde Amerikan Deniz
+                            Kuvvetleri’ne ait TRANSDEC’te gerçekleştirilen yarışma, dünyanın en prestijli otonom su
+                            altı yarışmasıdır. AUVSI derneği ve Robonation tarafından gerçekleştirilmektedir.
+                        </p>
+                        <p class="">2021'de COVİD salgını sebebiyle online olarak düzenlenen
+                            RoboSub2021’e Türkiye'den katılan tek takım olarak ülkemizi ve üniversitemizi
+                            uluslararası su altı robotiği camiasında temsil ettik. </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="container my-5 py-3-">
+                <div class="row justify-content-between align-items-center">
+                    <div class="col-lg-5 wow fadeInLeft" data-wow-delay="0.7s">
+                        <h2 class="section-title text-left mb-4 fw-bold">Teknofest</h2>
+                        <p class="">Takımımız Teknofest 2021 İnsansız Su Altı Sistemleri yarışmasında sıralama
+                            ödüllerinin verilememesi sebebiyle verilen mansiyon ödüllerinden biri olan <span
+                                class="fw-bold">En Özgün Tasarım Ödülü</span>'nü almıştır. Bu ödüle layık
+                            görülmemizin mekanik aksam, sistem tasarımı ve algoritma tasarımı olmak üzere 3 temel
+                            nedeni vardır.</p>
+                    </div>
+                    <div class="col-lg-6 wow fadeInRight" data-wow-delay="0.9s">
+                        <div class="">
+                            <video class="w-100 border border-secondary" controls>
+                                <source src="files/AUV_Teknofest_2021.mp4" type="video/mp4">
+
+                                Your browser does not support HTML video.
+                            </video>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+        <!--Video end-->
+    </div>
+
+
+    <!-- Testimonial Start -->
+    <div class="container-fluid py-5 bg-dark">
+
+        <div class="text-center mx-auto wow fadeInUp" data-wow-delay="0.1s" style="max-width: 600px;">
+
+            <h1 class="display-5 mb-5 fw-bold text-white">Medyada Biz</h1>
+        </div>
+        <div class="owl-carousel testimonial-carousel wow fadeInUp" data-wow-delay="0.1s">
+            <div class="testimonial-item text-center">
+                <div class="testimonial-img position-relative">
+                    <img class="img-fluid rounded-circle mx-auto mb-5" src="images/logo/haberlercom.png">
+                    <div class="btn-square bg-secondary rounded-circle">
+                        <i class="bi bi-quote text-white"></i>
+                    </div>
+                </div>
+                <div class="testimonial-text text-center rounded p-4 bg-dark text-white">
+                    <p>İTÜ AUV Takımı, RoboSub 2025 Yarışmasında Dünya Üçüncüsü Oldu</p>
+                    <h5 class="mb-1">haberler.com</h5>
+                </div>
+            </div>
+
+            <div class="testimonial-item text-center">
+                <div class="testimonial-img position-relative">
+                    <img class="img-fluid rounded-circle mx-auto mb-5" src="images/logo/anadoluajansi.png">
+                    <div class="btn-square bg-secondary rounded-circle">
+                        <i class="bi bi-quote text-white"></i>
+                    </div>
+                </div>
+                <div class="testimonial-text text-center rounded p-4 bg-dark text-white">
+                    <p>İTÜ AUV Takımı, otonom su altı aracıyla dünya üçüncülüğü elde etti</p>
+                    <h5 class="mb-1">Anadolu Ajansı</h5>
+                </div>
+            </div>
+
+            <div class="testimonial-item text-center">
+                <div class="testimonial-img position-relative">
+                    <img class="img-fluid rounded-circle mx-auto mb-5" src="images/logo/7deniz.png">
+                    <div class="btn-square bg-secondary rounded-circle">
+                        <i class="bi bi-quote text-white"></i>
+                    </div>
+                </div>
+                <div class="testimonial-text text-center rounded p-4 bg-dark text-white">
+                    <p>İTÜ AUV Takımı’ndan Uluslararası ve Ulusal Arenada Çifte Başarı</p>
+                    <h5 class="mb-1">7deniz</h5>
+                </div>
+            </div>
+            <div class="testimonial-item text-center">
+                <div class="testimonial-img position-relative">
+                    <img class="img-fluid rounded-circle mx-auto mb-5" src="images/logo/hurriyet.png">
+                    <div class="btn-square bg-secondary rounded-circle">
+                        <i class="bi bi-quote text-white"></i>
+                    </div>
+                </div>
+                <div class="testimonial-text text-center rounded p-4 bg-dark text-white">
+                    <p>Gençlerden "otonom su altı aracı"yla savunma sanayisine destek</p>
+                    <h5 class="mb-1">Hürriyet</h5>
+                </div>
+            </div>
+            <div class="testimonial-item text-center">
+                <div class="testimonial-img position-relative">
+                    <img class="img-fluid rounded-circle mx-auto mb-5" src="images/logo/ulusal.jpg">
+                    <div class="btn-square bg-secondary rounded-circle">
+                        <i class="bi bi-quote text-white"></i>
+                    </div>
+                </div>
+                <div class="testimonial-text text-center rounded p-4 text-white">
+                    <p>Yerli 'Otonom su altı aracı'</p>
+                    <h5 class="mb-1">Ulusal Kanal</h5>
+
+                </div>
+            </div>
+            <div class="testimonial-item text-center">
+                <div class="testimonial-img position-relative">
+                    <img class="img-fluid rounded-circle mx-auto mb-5" src="images/logo/gzt.png">
+                    <div class="btn-square bg-secondary rounded-circle">
+                        <i class="bi bi-quote text-white"></i>
+                    </div>
+                </div>
+                <div class="testimonial-text text-center rounded p-4 text-white">
+                    <p>Genç mühendisler yaptı: 'Özel su altı aracı'</p>
+                    <h5 class="mb-1">gzt</h5>
+
+                </div>
+            </div>
+            <div class="testimonial-item text-center">
+                <div class="testimonial-img position-relative">
+                    <img class="img-fluid rounded-circle mx-auto mb-5 bg-white" src="images/logo/itü.png">
+                    <div class="btn-square bg-secondary rounded-circle">
+                        <i class="bi bi-quote text-white"></i>
+                    </div>
+                </div>
+                <div class="testimonial-text text-center rounded p-4 text-white">
+                    <p>İTÜ AUV Takımı’ndan Otonom Su Altı Aracı Araştırmaları...</p>
+                    <h5 class="mb-1">İstanbul Teknik Üniversitesi</h5>
+
+                </div>
+            </div>
+            <div class="testimonial-item text-center">
+                <div class="testimonial-img position-relative">
+                    <img class="img-fluid rounded-circle mx-auto mb-5" src="images/logo/vatan.jpg">
+                    <div class="btn-square bg-secondary rounded-circle">
+                        <i class="bi bi-quote text-white"></i>
+                    </div>
+                </div>
+                <div class="testimonial-text text-center rounded p-4 text-white">
+                    <p>Gençler 'otonom su altı aracı' geliştirdi!</p>
+                    <h5 class="mb-1">Vatan Haber</h5>
+
+                </div>
+            </div>
+        </div>
+
+    </div>
+    <!-- Testimonial End -->
+
+    <!--Timeline start-->
+    <section class="bg-dark">
+        <div class="container py-5">
+            <div class="main-timeline-2">
+                <div class="timeline-2 left-2 wow fadeInLeft" data-wow-delay="0.1s">
+                    <div class="card">
+                        <img src="images/RoboSub 2025.jpg" class="card-img-top" alt="Responsive image">
+                        <div class="card-body p-4">
+                            <div class="d-flex align-items-center justify-content-between">
+                                <h4 class="fw-bold m-0">Robosub 2025</h4>
+                                <p class="text-muted ms-2 my-0"><i class="far fa-clock" aria-hidden="true"></i> 2025
+                                </p>
+                            </div>
+                            <div class="icon-line">
+                                <p><i class="fa-solid fa-ranking-star"></i> 59 takım arasından Dünya 3.’lüğü</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-2 right-2 wow fadeInRight" data-wow-delay="0.1s">
+                    <div class="card">
+                        <img src="images/Teknofest 2025.jpg" class="card-img-top" alt="Responsive image">
+                        <div class="card-body p-4">
+                            <div class="d-flex align-items-center justify-content-between">
+                                <h4 class="fw-bold m-0">Teknofest 2025</h4>
+                                <p class="text-muted ms-2 my-0"><i class="far fa-clock" aria-hidden="true"></i> 2025
+                                </p>
+                            </div>
+                            <div class="icon-line">
+                                <p><i class="fa-solid fa-ranking-star"></i> İnsansız Su Altı Sistemleri İleri Kategori
+                                    3.’lüğü</p>
+                                <p><i class="bi bi-award"></i> En Özgün Yazılım mansiyon ödülü</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-2 left-2 wow fadeInLeft" data-wow-delay="0.1s">
+                    <div class="card">
+                        <img src="images/2024_robosub.jpeg" class="card-img-top" alt="Responsive image">
+                        <div class="card-body p-4">
+                            <div class="d-flex align-items-center justify-content-between">
+                                <h4 class="fw-bold m-0">Robosub 2024</h4>
+                                <p class="text-muted ms-2 my-0"><i class="far fa-clock" aria-hidden="true"></i> 2024
+                                </p>
+                            </div>
+                            <div class="icon-line">
+                                <p><i class="fa-solid fa-ranking-star"></i> Teknik Sunum kategorisinde birincilik.</p>
+                                <p><i class="bi bi-award"></i> Teknik Dokümantasyon kategorisinde üçüncülük.</p>
+                                <p><i class="bi bi-award"></i> En iyi görev yapan takım.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-2 right-2 wow fadeInRight" data-wow-delay="0.1s">
+                    <div class="card">
+                        <img src="images/2023_italya_rami.jpg" class="card-img-top" alt="Responsive image">
+                        <div class="card-body p-4">
+                            <div class="d-flex align-items-center justify-content-between">
+                                <h4 class="fw-bold m-0">RAMI Competition</h4>
+                                <p class="text-muted ms-2 my-0"><i class="far fa-clock" aria-hidden="true"></i> 2023
+                                </p>
+                            </div>
+                            <div class="icon-line">
+                                <p><i class="fa-solid fa-ranking-star"></i> Yarışma görevlerinde ikincilik derecesi.</p>
+                                <p><i class="bi bi-award"></i> En iyi teknik sunum ödülü.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-2 left-2 wow fadeInLeft" data-wow-delay="0.1s">
+                    <div class="card">
+                        <img src="images/101.jpeg" class="card-img-top" alt="Responsive image">
+                        <div class="card-body p-4">
+                            <div class="d-flex align-items-center justify-content-between">
+                                <h4 class="fw-bold m-0">Singapore AUV Challenge</h4>
+                                <p class="text-muted ms-2 my-0"><i class="far fa-clock" aria-hidden="true"></i> 2022
+                                </p>
+                            </div>
+                            <p><i class="bi bi-trophy"></i> Dünya çapındaki takımlar arasında birincilik.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-2 right-2 wow fadeInRight" data-wow-delay="0.1s">
+                    <div class="card">
+                        <img src="images/DSC01381.jpg" class="card-img-top" alt="Responsive image">
+                        <div class="card-body p-4">
+                            <div class="d-flex align-items-center justify-content-between">
+                                <h4 class="fw-bold m-0">Robosub</h4>
+                                <p class="text-muted ms-2 my-0"><i class="far fa-clock" aria-hidden="true"></i> 2021
+                                </p>
+                            </div>
+                            <p><i class="fa-solid fa-ranking-star"></i> Finalist.</p>
+
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-2 left-2 wow fadeInLeft" data-wow-delay="0.1s">
+                    <div class="card">
+                        <img src="images/DSC_9993-2.jpg" class="card-img-top" alt="Responsive image">
+                        <div class="card-body p-4">
+                            <div class="d-flex align-items-center justify-content-between">
+                                <h4 class="fw-bold m-0">Teknofest</h4>
+                                <p class="text-muted ms-2 my-0"><i class="far fa-clock" aria-hidden="true"></i> 2021
+                                </p>
+                            </div>
+                            <p><i class="bi bi-award"></i> En özgün tasarım ödülü.</p>
+
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--Timeline end-->
+
+    <!-- Sponsors start -->
+    <div class="container-fluid" style="background-color: #f8f8f8;">
+        <section id="clients" class="clients container-fluid my-4">
+            <div class="container" data-aos="zoom-out">
+                <h1 class="display-6 mb-5 fw-bold text-center">Güncel Sponsorlarımız</h1>
+                <div style="position: relative;">
+                    <img class="w-100" src="images\GüncelSponsorlar2526.png" alt="">
+                    <!-- tc_sanayi -->
+                    <a href="https://www.sanayi.gov.tr/anasayfa" target="_blank">
+                        <div style="position: absolute; left: 19%; top: 3%; width: 25%; height: 20%;"></div>
+                    </a>
+                    <!-- milliteknoloji -->
+                    <a href="https://t3vakfi.org/tr/hakkimizda/mth/" target="_blank">
+                        <div style="position: absolute; left: 46%; top: 3%; width: 9%; height: 19%;"></div>
+                    </a>
+                    <!-- tubitak -->
+                    <a href="https://tubitak.gov.tr/tr" target="_blank">
+                        <div style="position: absolute; left: 59%; top: 4%; width: 7%; height: 19%;"></div>
+                    </a>
+                    <!-- thy -->
+                    <a href="https://www.turkishairlines.com/" target="_blank">
+                        <div style="position: absolute; left: 68%; top: 3%; width: 10%; height: 21%;"></div>
+                    </a>
+                    <!-- itu -->
+                    <a href="https://www.itu.edu.tr/" target="_blank">
+                        <div style="position: absolute; left: 33%; top: 25%; width: 19%; height: 28%;"></div>
+                    </a>
+                    <!-- gelistirme -->
+                    <a href="https://www.itugvakif.org.tr/" target="_blank">
+                        <div style="position: absolute; left: 53%; top: 23%; width: 9%; height: 27%;"></div>
+                    </a>
+                    <!-- deniz_ticaret_odasi -->
+                    <a href="https://www.denizticaretodasi.org.tr/" target="_blank">
+                        <div style="position: absolute; left: 4%; top: 48%; width: 11%; height: 27%;"></div>
+                    </a>
+                    <!-- inceshipping -->
+                    <a href="https://inceshipping.com/" target="_blank">
+                        <div style="position: absolute; left: 16%; top: 54%; width: 37%; height: 16%;"></div>
+                    </a>
+                    <!-- tgisb -->
+                    <a href="https://gisbir.org/" target="_blank">
+                        <div style="position: absolute; left: 54%; top: 52%; width: 42%; height: 18%;"></div>
+                    </a>
+                    <!-- autodesk -->
+                    <a href="https://www.autodesk.com/" target="_blank">
+                        <div style="position: absolute; left: 17%; top: 82%; width: 21%; height: 13%;"></div>
+                    </a>
+                    <!-- denar -->
+                    <a href="https://den-ar.com/" target="_blank">
+                        <div style="position: absolute; left: 42%; top: 73%; width: 13%; height: 27%;"></div>
+                    </a>
+                    <!-- linarite.ai -->
+                    <a href="https://linarite.ai/" target="_blank">
+                        <div style="position: absolute; left: 60%; top: 83%; width: 19%; height: 12%;"></div>
+                    </a>
+                </div>
+
+                <h1 class="display-6 mb-5 fw-bold text-center">Eski Sponsorlarımız</h1>
+                <div style="position: relative;">
+                    <img class="w-100" src="images\Önceki Sponsorlarımız (1)2526.png" alt="">
+                    <!-- gemi_makine -->
+                    <a href="https://www.gmo.org.tr/" target="_blank">
+                        <div style="position: absolute; left: 5%; top: 4%; width: 23%; height: 59%;"></div>
+                    </a>
+                    <!-- kuzey star shipyard -->
+                    <a href="https://www.kuzeystar.com/" target="_blank">
+                        <div style="position: absolute; left: 34%; top: 7%; width: 30%; height: 25%;"></div>
+                    </a>
+                    <!-- bulut makina -->
+                    <a href="https://www.bulutmakina.com/" target="_blank">
+                        <div style="position: absolute; left: 39%; top: 32%; width: 20%; height: 27%;"></div>
+                    </a>
+                    <!-- gimas -->
+                    <a href="https://www.gimas.gen.tr/" target="_blank">
+                        <div style="position: absolute; left: 7%; top: 76%; width: 20%; height: 18%;"></div>
+                    </a>
+                    <!-- gemi_insa_sanayicileri_birligi -->
+                    <a href="https://gisbir.org/" target="_blank">
+                        <div style="position: absolute; left: 36%; top: 73%; width: 59%; height: 25%;"></div>
+                    </a>
+                    <!-- unnamed sponsor -->
+                    <a href="https://www.itugvakif.org.tr/" target="_blank">
+                        <div style="position: absolute; left: 71%; top: 6%; width: 18%; height: 54%;"></div>
+                    </a>
+                </div>
+
+                <div style="position: relative;">
+                    <img class="w-100" src="images\Önceki Sponsorlarımız (2)2526.png" alt="">
+                    <!-- msc -->
+                    <a href="https://www.msc.com/" target="_blank">
+                        <div style="position: absolute; left: 9%; top: 6%; width: 15%; height: 33%;"></div>
+                    </a>
+                    <!-- medlog -->
+                    <a href="https://www.medlog.com.tr/" target="_blank">
+                        <div style="position: absolute; left: 38%; top: 13%; width: 23%; height: 17%;"></div>
+                    </a>
+                    <!-- asyaport -->
+                    <a href="https://www.asyaport.com/" target="_blank">
+                        <div style="position: absolute; left: 69%; top: 2%; width: 23%; height: 40%;"></div>
+                    </a>
+                    <!-- gisaş -->
+                    <a href="https://gisasgemi.com/" target="_blank">
+                        <div style="position: absolute; left: 8%; top: 43%; width: 16%; height: 29%;"></div>
+                    </a>
+                    <!-- adcolony -->
+                    <a href="https://www.digitalturbine.com/" target="_blank">
+                        <div style="position: absolute; left: 37%; top: 41%; width: 25%; height: 18%;"></div>
+                    </a>
+                    <!-- tekhnelogos -->
+                    <a href="https://www.tekhnelogos.com/" target="_blank">
+                        <div style="position: absolute; left: 70%; top: 45%; width: 23%; height: 22%;"></div>
+                    </a>
+                    <!-- fibabanka -->
+                    <a href="https://www.fibabanka.com.tr/" target="_blank">
+                        <div style="position: absolute; left: 4%; top: 78%; width: 25%; height: 16%;"></div>
+                    </a>
+                    <!-- aselsan -->
+                    <a href="https://www.aselsan.com/" target="_blank">
+                        <div style="position: absolute; left: 37%; top: 78%; width: 25%; height: 16%;"></div>
+                    </a>
+
+                </div>
+
+                <div style="position: relative;">
+                    <img class="w-100" src="images\Önceki Sponsorlarımız (3)2526.png" alt="">
+                    <!-- inceshipping -->
+                    <a href="https://inceshipping.com/" target="_blank">
+                        <div style="position: absolute; left: 25%; top: 2%; width: 50%; height: 23%;"></div>
+                    </a>
+                    <!-- ticaretodası -->
+                    <a href="https://www.denizticaretodasi.org.tr/" target="_blank">
+                        <div style="position: absolute; left: 10%; top: 29%; width: 14%; height: 29%;"></div>
+                    </a>
+                    <!-- itü -->
+                    <a href="https://www.itu.edu.tr/" target="_blank">
+                        <div style="position: absolute; left: 38%; top: 26%; width: 21%; height: 29%;"></div>
+                    </a>
+                    <!-- turkish_cargo -->
+                    <a href="https://turkishcargo.com/" target="_blank">
+                        <div style="position: absolute; left: 70%; top: 30%; width: 21%; height: 24%;"></div>
+                    </a>
+                    <!-- tsd -->
+                    <a href="https://esatis-tsddestek.com.tr/" target="_blank">
+                        <div style="position: absolute; left: 6%; top: 58%; width: 22%; height: 17%;"></div>
+                    </a>
+                    <!-- enterprise -->
+                    <a href="https://www.enterprise.com/en/home.html" target="_blank">
+                        <div style="position: absolute; left: 40%; top: 60%; width: 19%; height: 12%;"></div>
+                    </a>
+                    <!-- autodesk -->
+                    <a href="https://www.autodesk.com/" target="_blank">
+                        <div style="position: absolute; left: 71%; top: 57%; width: 21%; height: 15%;"></div>
+                    </a>
+                    <!-- mutcan -->
+                    <a href="https://mutcan.com/" target="_blank">
+                        <div style="position: absolute; left: 9%; top: 81%; width: 16%; height: 18%;"></div>
+                    </a>
+                    <!-- solem -->
+                    <a href="https://www.solem.com.tr/" target="_blank">
+                        <div style="position: absolute; left: 42%; top: 80%; width: 17%; height: 21%;"></div>
+                    </a>
+                    <!-- linarite.ai -->
+                    <a href="https://linarite.ai/" target="_blank">
+                        <div style="position: absolute; left: 71%; top: 84%; width: 20%; height: 14%;"></div>
+                    </a>
+                </div>
+
+                <h1 class="display-6 mb-5 fw-bold text-center">Malzeme Tedarikçilerimiz</h1>
+                <div style="position: relative;">
+                    <img class="w-100" src="images\Malzeme Tedarikçilerimiz2526.png" alt="">
+                    <!-- phoenix -->
+                    <a href="https://www.phoenixcontact.com/en-pc/" target="_blank">
+                        <div style="position: absolute; left: 17%; top: 11%; width: 25%; height: 21%;"></div>
+                    </a>
+                    <!-- procase -->
+                    <a href="https://procase.com.tr/" target="_blank">
+                        <div style="position: absolute; left: 57%; top: 9%; width: 25%; height: 22%;"></div>
+                    </a>
+                    <!-- izeltaş -->
+                    <a href="https://izeltas.com.tr/" target="_blank">
+                        <div style="position: absolute; left: 16%; top: 43%; width: 29%; height: 17%;"></div>
+                    </a>
+                    <!-- unalharita -->
+                    <a href="https://www.unalharita.com/" target="_blank">
+                        <div style="position: absolute; left: 63%; top: 35%; width: 18%; height: 36%;"></div>
+                    </a>
+                    <!-- exom -->
+                    <a href="https://www.e-kom.com/" target="_blank">
+                        <div style="position: absolute; left: 6%; top: 72%; width: 15%; height: 22%;"></div>
+                    </a>
+                    <!-- tesa -->
+                    <a href="https://www.tesa.com/tr-tr" target="_blank">
+                        <div style="position: absolute; left: 24%; top: 74%; width: 16%; height: 16%;"></div>
+                    </a>
+                    <!-- hutek -->
+                    <a href="https://www.hutekmold.com/" target="_blank">
+                        <div style="position: absolute; left: 43%; top: 71%; width: 15%; height: 24%;"></div>
+                    </a>
+                    <!-- soldex -->
+                    <a href="https://www.soldex.com.tr/" target="_blank">
+                        <div style="position: absolute; left: 59%; top: 73%; width: 16%; height: 13%;"></div>
+                    </a>
+                    <!-- altium -->
+                    <a href="https://www.altium.com/" target="_blank">
+                        <div style="position: absolute; left: 77%; top: 72%; width: 15%; height: 15%;"></div>
+                    </a>
+                </div>
+
+            </div>
+        </section>
+    </div>
+    <!-- Sponsors end -->
+
+
+    <!-- Footer Start -->
+    <div class="container-fluid bg-dark text-white-50 footer pt-5 px-5">
+        <div class="row g-5">
+            <div class="col-lg-4 col-md-12 d-flex justify-content-center mt-4">
+                <div class="text-center">
+                    <a href="indexTR.html" class="navbar-brand ">
+                        <img src="images/logo/auvLogo.png" width="200px" alt="">
+                    </a>
+
+                    <div class="d-flex pt-5">
+                        <a class="btn btn-square me-1" href="https://www.instagram.com/ituauvteam/" target="_blank"><i
+                                class="bi bi-instagram"></i></a>
+                        <a class="btn btn-square me-1" href="https://linktr.ee/ituauv" target="_blank"><i
+                                class="bi bi-asterisk"></i></a>
+                        <a class="btn btn-square me-1" href="https://twitter.com/ituauvteam" target="_blank"><i
+                                class="bi bi-twitter"></i></a>
+                        <a class="btn btn-square me-0" href="https://www.linkedin.com/company/itu-auv-team"
+                            target="_blank"><i class="bi bi-linkedin"></i></a>
+                        <a class="btn btn-square me-0" href="https://github.com/itu-auv" target="_blank"><i
+                                class="bi bi-github"></i></a>
+                        <a class="btn btn-square me-0" href="mailto:auv@itu.edu.tr"><i
+                                class="bi bi-envelope-fill"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-12d-flex justify-content-center mt-4">
+                <div class="text-center">
+                    <h5 class="text-white mb-4">Adres</h5>
+                    <p><i class="bi bi-geo-alt-fill me-3"></i>İTU Maslak Kampüsü,
+                        İstanbul/Türkiye</p>
+                    <p><i class="bi bi-envelope me-3"></i>ituauvteam@gmail.com</p>
+                    <p><i class="bi bi-envelope me-3"></i>auv@itu.edu.tr</p>
+                </div>
+
+            </div>
+            <div class="col-lg-4 col-md-12 d-flex justify-content-center mt-4">
+                <div>
+                    <h5 class="text-white mb-4">Hızlı Bağlantılar</h5>
+                    <a class="btn btn-link" href="indexTR.html">Hakkımızda</a>
+                    <a class="btn btn-link" href="iletisim.php">İletişime Geç</a>
+                    <a class="btn btn-link" href="arac.html">Araçlarımız</a>
+                    <a class="btn btn-link" href="takım.html">Takımımız</a>
+
+                </div>
+            </div>
+        </div>
+
+        <div class="container-fluid copyright">
+            <div class="container">
+                <div class="row">
+                    <div class="col text-center">
+                        &copy; <a href="/indexTR.html">ITÜ AUV Takımı</a>, All Right Reserved.
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Footer End -->
+
+
+
+    <script src="js/jquery.fancybox.min.js"></script>
+    <script src="js/jquery-3.4.1.min.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+    <script src="lib/parallax/parallax.min.js"></script>
+    <script src="js/custom/navbar.js"></script>
+    <script src="lib/swiper/swiper-bundle.min.js"></script>
+</body>
+
+</html>

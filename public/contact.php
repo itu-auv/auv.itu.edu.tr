@@ -55,7 +55,7 @@
             </div>
 
             <nav class="navbar navbar-dark navbar-expand-lg  py-lg-0 px-lg-5 wow fadeIn" data-wow-delay="0.1s">
-                <a href="index.html" class="navbar-brand ms-4 ms-lg-0">
+                <a href="indexTR.html" class="navbar-brand ms-4 ms-lg-0">
                     <img src="images/logo/auvLogo.png" width="100px" alt="">
                 </a>
                 <button type="button" class="navbar-toggler me-4" data-bs-toggle="collapse"
@@ -66,7 +66,7 @@
 
                     <ul class="navbar-nav ms-auto p-4 p-lg-0">
                         <li class="nav-item">
-                            <a href="indexEN.html" class="nav-link active">Home</a>
+                            <a href="index.html" class="nav-link active">Home</a>
                         </li>
                         <li class="nav-item">
                             <a href="team.html" class="nav-link dropdown-toggle" id="teamLink">Our Team</a>
@@ -189,7 +189,7 @@
             <div class="row g-5">
                 <div class="col-lg-4 col-md-12 d-flex justify-content-center mt-4">
                     <div class="text-center">
-                        <a href="index.html" class="navbar-brand ">
+                        <a href="indexTR.html" class="navbar-brand ">
                             <img src="images/logo/auvLogo.png" width="200px" alt="">
                         </a>
 
@@ -222,7 +222,7 @@
                 <div class="col-lg-4 col-md-12 d-flex justify-content-center mt-4">
                     <div>
                         <h5 class="text-white mb-4">Quick Links</h5>
-                        <a class="btn btn-link" href="index.html">About Us</a>
+                        <a class="btn btn-link" href="indexTR.html">About Us</a>
                         <a class="btn btn-link" href="contact.html">Contact Us</a>
                         <a class="btn btn-link" href="vehicle.html">Our Vehicles</a>
                         <a class="btn btn-link" href="team.html">Teams</a>
@@ -235,7 +235,7 @@
                 <div class="container">
                     <div class="row">
                         <div class="col text-center">
-                            &copy; <a href="/index.html">ITU AUV Team</a>, All Right Reserved.
+                            &copy; <a href="/indexTR.html">ITU AUV Team</a>, All Right Reserved.
                         </div>
 
                     </div>
