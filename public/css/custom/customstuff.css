@@ -1266,3 +1266,151 @@ clients
         font-size: 0.8rem !important;
     }
 }
+
+/* Floating bulletin button — perfectly circular, expands to pill on hover */
+.bulletin-fab {
+    position: fixed;
+    right: 28px;
+    bottom: 28px;
+    z-index: 1030;
+    width: 60px;
+    height: 60px;
+    padding: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: flex-start;
+    background: radial-gradient(circle at 30% 25%, #316f86 0%, #275D73 45%, #14394a 100%);
+    color: #ffffff;
+    text-decoration: none;
+    border: 1px solid rgba(164, 179, 191, 0.35);
+    border-radius: 999px;
+    box-shadow:
+        0 8px 24px rgba(0, 0, 0, 0.4),
+        inset 0 1px 0 rgba(255, 255, 255, 0.12);
+    font-weight: 600;
+    letter-spacing: 0.3px;
+    overflow: hidden;
+    white-space: nowrap;
+    animation: bulletin-fab-glow 3.2s ease-in-out infinite;
+    transition: width 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+                transform 0.3s ease,
+                box-shadow 0.35s ease,
+                background 0.4s ease;
+}
+
+.bulletin-fab i {
+    font-size: 1.45rem;
+    color: #ffffff;
+    width: 60px;
+    height: 60px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.bulletin-fab-label {
+    opacity: 0;
+    padding-right: 1.4rem;
+    transform: translateX(-8px);
+    transition: opacity 0.25s ease 0.1s, transform 0.35s ease 0.05s;
+}
+
+.bulletin-fab:hover,
+.bulletin-fab:focus-visible {
+    width: 290px;
+    transform: translateY(-3px);
+    animation: none;
+    box-shadow:
+        0 14px 32px rgba(39, 93, 115, 0.55),
+        0 0 24px rgba(58, 128, 153, 0.65),
+        0 0 0 4px rgba(164, 179, 191, 0.18),
+        inset 0 1px 0 rgba(255, 255, 255, 0.18);
+    background: radial-gradient(circle at 30% 25%, #3a8099 0%, #275D73 50%, #1a4053 100%);
+    color: #ffffff;
+    text-decoration: none;
+    outline: none;
+}
+
+.bulletin-fab:hover i,
+.bulletin-fab:focus-visible i {
+    transform: rotate(-10deg) scale(1.05);
+}
+
+.bulletin-fab:hover .bulletin-fab-label,
+.bulletin-fab:focus-visible .bulletin-fab-label {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+/* Attention pulse on the circle so users notice it */
+.bulletin-fab::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: 999px;
+    box-shadow: 0 0 0 0 rgba(164, 179, 191, 0.6);
+    animation: bulletin-fab-pulse 2.6s ease-out infinite;
+    pointer-events: none;
+}
+
+.bulletin-fab:hover::after,
+.bulletin-fab:focus-visible::after {
+    animation: none;
+}
+
+@keyframes bulletin-fab-pulse {
+    0%   { box-shadow: 0 0 0 0 rgba(164, 179, 191, 0.55); }
+    70%  { box-shadow: 0 0 0 16px rgba(164, 179, 191, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(164, 179, 191, 0); }
+}
+
+/* Breathing ambient glow — always on, draws the eye */
+@keyframes bulletin-fab-glow {
+    0%, 100% {
+        box-shadow:
+            0 8px 24px rgba(0, 0, 0, 0.4),
+            0 0 20px rgba(80, 165, 195, 0.6),
+            0 0 40px rgba(58, 128, 153, 0.35),
+            0 0 60px rgba(58, 128, 153, 0),
+            inset 0 1px 0 rgba(255, 255, 255, 0.15);
+    }
+    50% {
+        box-shadow:
+            0 8px 24px rgba(0, 0, 0, 0.4),
+            0 0 32px rgba(120, 200, 225, 0.95),
+            0 0 64px rgba(80, 165, 195, 0.6),
+            0 0 96px rgba(58, 128, 153, 0.3),
+            inset 0 1px 0 rgba(255, 255, 255, 0.22);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .bulletin-fab,
+    .bulletin-fab::after {
+        animation: none;
+    }
+}
+
+/* Mobile: center horizontally at the bottom */
+@media (max-width: 767.98px) {
+    .bulletin-fab {
+        right: auto;
+        left: 50%;
+        bottom: 20px;
+        width: 56px;
+        height: 56px;
+        transform: translateX(-50%);
+    }
+    .bulletin-fab i {
+        width: 56px;
+        height: 56px;
+        font-size: 1.35rem;
+    }
+    .bulletin-fab:hover,
+    .bulletin-fab:focus-visible {
+        width: min(320px, calc(100vw - 32px));
+        transform: translateX(-50%) translateY(-3px);
+    }
+}
