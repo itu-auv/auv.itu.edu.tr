@@ -84,96 +84,48 @@
 })(jQuery);
 
 
-document.addEventListener("DOMContentLoaded", function() {
-    const teamLink = document.getElementById('teamLink');
-    const dropdownMenu = teamLink.nextElementSibling;
-    let tapCount = 0;
-
-    teamLink.addEventListener('click', function(event) {
-        if (window.innerWidth <= 991.98) {
-            event.preventDefault();
-            tapCount++;
-
-            if (tapCount === 1) {
-                dropdownMenu.style.display = 'block';
-                setTimeout(() => { tapCount = 0; }, 300);  // Reset tap count after 300ms
-            } else if (tapCount === 2) {
-                window.location.href = teamLink.getAttribute('href');
-            }
-        }
-    });
-
-    document.addEventListener('click', function(event) {
-        if (!teamLink.contains(event.target) && !dropdownMenu.contains(event.target)) {
-            dropdownMenu.style.display = 'none';
-            tapCount = 0;
-        }
-    });
-});
-
-document.addEventListener("DOMContentLoaded", function() {
-    const teamLink = document.getElementById('vehicleLink');
-    const dropdownMenu = teamLink.nextElementSibling;
-    let tapCount = 0;
-
-    teamLink.addEventListener('click', function(event) {
-        if (window.innerWidth <= 991.98) {
-            event.preventDefault();
-            tapCount++;
-
-            if (tapCount === 1) {
-                dropdownMenu.style.display = 'block';
-                setTimeout(() => { tapCount = 0; }, 300);  // Reset tap count after 300ms
-            } else if (tapCount === 2) {
-                window.location.href = teamLink.getAttribute('href');
-            }
-        }
-    });
-
-    document.addEventListener('click', function(event) {
-        if (!teamLink.contains(event.target) && !dropdownMenu.contains(event.target)) {
-            dropdownMenu.style.display = 'none';
-            tapCount = 0;
-        }
-    });
-});
-
-
-document.addEventListener('DOMContentLoaded', () => {
-  
-  /**
-   * Clients Slider
-   */
-  new Swiper('.clients-slider', {
-    speed: 400,
-    loop: true,
-    autoplay: {
-      delay: 5000,
-      disableOnInteraction: false
-    },
-    slidesPerView: 'auto',
-    breakpoints: {
-      320: {
-        slidesPerView: 2,
-        spaceBetween: 40
-      },
-      480: {
-        slidesPerView: 3,
-        spaceBetween: 60
-      },
-      640: {
-        slidesPerView: 4,
-        spaceBetween: 80
-      },
-      992: {
-        slidesPerView: 6,
-        spaceBetween: 120
-      }
-    }
-  });
-
-
-
-});
 //make dropdown menus work on mobile
+// First tap opens the menu, a quick second tap follows the link.
+// On desktop the menus open with CSS :hover, so this code must not touch them there.
+var MOBILE_NAV_MAX_WIDTH = 991.98;
 
+function setupMobileDropdown(linkId) {
+    const link = document.getElementById(linkId);
+    if (!link || !link.nextElementSibling) return;  // page without this menu (e.g. layout.html)
+    const dropdownMenu = link.nextElementSibling;
+    let tapCount = 0;
+
+    link.addEventListener('click', function(event) {
+        if (window.innerWidth > MOBILE_NAV_MAX_WIDTH) return;
+        event.preventDefault();
+        tapCount++;
+
+        if (tapCount === 1) {
+            dropdownMenu.style.display = 'block';
+            setTimeout(() => { tapCount = 0; }, 300);  // Reset tap count after 300ms
+        } else if (tapCount === 2) {
+            window.location.href = link.getAttribute('href');
+        }
+    });
+
+    document.addEventListener('click', function(event) {
+        if (window.innerWidth > MOBILE_NAV_MAX_WIDTH) return;
+        if (!link.contains(event.target) && !dropdownMenu.contains(event.target)) {
+            dropdownMenu.style.display = '';  // let the CSS hide it again
+            tapCount = 0;
+        }
+    });
+
+    // Remove inline style left over from mobile so the desktop hover CSS keeps working
+    window.addEventListener('resize', function() {
+        if (window.innerWidth > MOBILE_NAV_MAX_WIDTH) {
+            dropdownMenu.style.display = '';
+            tapCount = 0;
+        }
+    });
+}
+
+document.addEventListener("DOMContentLoaded", function() {
+    setupMobileDropdown('teamLink');
+    setupMobileDropdown('vehicleLink');
+});

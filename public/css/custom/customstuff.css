@@ -134,6 +134,11 @@
 }
 
 @media (max-width: 991.98px) {
+    /* Keep the language switch inside the dark mobile menu */
+    .navbar .navbar-collapse {
+        background: var(--dark);
+    }
+
     .navbar .navbar-nav {
         margin-top: 10px;
         border-top: 1px solid rgba(0, 0, 0, .07);
