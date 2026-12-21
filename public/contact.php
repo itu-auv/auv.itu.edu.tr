@@ -102,7 +102,7 @@
 
 
                     </ul>
-                    <div class="d-none d-lg-flex ms-2">
+                    <div class="d-flex ms-lg-2 px-4 pb-4 px-lg-0 pb-lg-0">
                         <a class="" href="iletisim.php">
 
                             <div class="d-inline-block rounded-pill bg-secondary text-white py-1 px-3 ">Turkish<i
@@ -223,7 +223,7 @@
                     <div>
                         <h5 class="text-white mb-4">Quick Links</h5>
                         <a class="btn btn-link" href="indexTR.html">About Us</a>
-                        <a class="btn btn-link" href="contact.html">Contact Us</a>
+                        <a class="btn btn-link" href="contact.php">Contact Us</a>
                         <a class="btn btn-link" href="vehicle.html">Our Vehicles</a>
                         <a class="btn btn-link" href="team.html">Teams</a>
 
@@ -247,8 +247,7 @@
 
 
 
-        <script src="js/jquery.fancybox.min.js"></script>
-        <script src="js/jquery-3.4.1.min.js"></script>
+        <script src="js/jquery-3.7.1.min.js"></script>
         <script src="js/bootstrap.bundle.min.js"></script>
         <script src="lib/wow/wow.min.js"></script>
         <script src="lib/easing/easing.min.js"></script>

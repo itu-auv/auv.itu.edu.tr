@@ -46,10 +46,24 @@ document.addEventListener('DOMContentLoaded', () => {
         return '<p>' + content.replace(/\n\n/g, '</p><p>').replace(/\n/g, '<br>') + '</p>';
     }
 
+    // Locale-aware lowercase: plain toLowerCase() turns "İ" into "i̇" (i + combining dot),
+    // so Turkish words with İ/I never matched
+    const textLocale = isEnglish ? 'en' : 'tr';
+    function normalizeText(text) {
+        return String(text || '').toLocaleLowerCase(textLocale);
+    }
+
     // Fetch posts
     fetch(jsonPath)
         .then(response => response.json())
         .then(data => {
+            // Precompute searchable text: visible text only (no HTML/markdown tags), lowercased with locale rules
+            data.forEach(post => {
+                const tempDiv = document.createElement('div');
+                tempDiv.innerHTML = parseContent(post.content);
+                const plainText = tempDiv.textContent || tempDiv.innerText || '';
+                post._searchText = normalizeText(post.title + ' ' + plainText);
+            });
             allPosts = data.sort((a, b) => new Date(b.date) - new Date(a.date)); // Sort new to old
             populateYearFilter(allPosts);
             renderPosts();
@@ -77,8 +91,7 @@ document.addEventListener('DOMContentLoaded', () => {
             const postDate = new Date(post.date);
             const matchesCategory = activeCategory === 'all' || post.sub_team === activeCategory;
             const matchesYear = activeYear === 'all' || postDate.getFullYear().toString() === activeYear;
-            const matchesSearch = post.title.toLowerCase().includes(searchQuery) || 
-                                  post.content.toLowerCase().includes(searchQuery);
+            const matchesSearch = post._searchText.includes(searchQuery);
 
             return matchesCategory && matchesYear && matchesSearch;
         });
@@ -125,7 +138,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     function getCategoryClass(category) {
         if (!category) return 'cat-general';
-        const cat = category.toLowerCase();
+        const cat = category.toLocaleLowerCase('tr');
         
         // Check Turkish names
         if (cat === 'yazılım' || cat === 'software') return 'cat-software';
@@ -154,7 +167,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     searchInput.addEventListener('input', (e) => {
-        searchQuery = e.target.value.toLowerCase();
+        searchQuery = normalizeText(e.target.value.trim());
         renderPosts();
     });
 
@@ -162,7 +175,9 @@ document.addEventListener('DOMContentLoaded', () => {
     window.openBlogModal = function(id) {
         const post = allPosts.find(p => p.id === id);
         if (!post) return;
-        
+        // Don't stack a second modal on a fast double click (it would get stuck open)
+        if (document.getElementById('active-blog-modal')) return;
+
         const modalHtml = `
             <div class="blog-modal-overlay" onclick="closeBlogModal()">
                 <div class="blog-modal-content" onclick="event.stopPropagation()">
